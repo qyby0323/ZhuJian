@@ -1,0 +1,18 @@
+* text=auto
+*.py text eol=lf
+*.cs text eol=lf
+*.md text eol=lf
+*.ps1 text eol=crlf
+*.png binary
+*.ico binary
+*.exe binary
+*.dll binary
+*.pyd binary
+*.zip binary
+*.pyz binary
+*.marshal binary
+_internal/** binary linguist-vendored
+recovery/** linguist-vendored
+
+.gitignore text eol=lf
+.gitattributes text eol=lf
